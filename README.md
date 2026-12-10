@@ -7,4 +7,3 @@
 [instagram]: https://www.instagram.com/simply.sasha24/
 [linkedin]: https://linkedin.com/in/sasharynieto
 
-
